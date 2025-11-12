@@ -64,7 +64,7 @@ const Hero = () => {
     })
   }, []);
   return (
-    <div>
+    <>
       <section id="hero" className="noisy">
         <h1 className="title">MOJITO</h1>
         <img
@@ -108,7 +108,7 @@ const Hero = () => {
           preload="auto"
         />
       </div>
-    </div>
+    </>
   );
 };
 
