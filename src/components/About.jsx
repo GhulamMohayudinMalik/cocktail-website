@@ -26,7 +26,7 @@ const About = () => {
         })
         .from('.top-grid > div, .bottom-grid > div', {
             opacity: 0, 
-            duration: 1, 
+            duration: 0.25, 
             ease: 'power1.inOut',
             stagger: 0.05
         })

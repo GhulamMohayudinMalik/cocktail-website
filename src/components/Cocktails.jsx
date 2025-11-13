@@ -41,8 +41,8 @@ const Cocktails = () => {
           <h2>Most popular cocktails</h2>
 
           <ul>
-            {cocktailLists.map(({ id, name, country, detail, price }) => (
-              <li key={id}>
+            {cocktailLists.map(({ name, country, detail, price }) => (
+              <li key={name}>
                 <div className="md:me-28">
                   <h3>{name}</h3>
                   <p>
@@ -59,8 +59,8 @@ const Cocktails = () => {
           <h2>Most loved mocktails</h2>
 
           <ul>
-            {mockTailLists.map(({ id, name, country, detail, price }) => (
-              <li key={id}>
+            {mockTailLists.map(({name, country, detail, price }) => (
+              <li key={name}>
                 <div className="me-28">
                   <h3>{name}</h3>
                   <p>
