@@ -30,14 +30,24 @@ const Contact = () => {
             yPercent: 100, 
             stagger: 0.07,
         })
+
+        const leavesTimeLine = gsap.timeline({
+            scrollTrigger:{
+                trigger: '#contact',
+                start: 'top center',
+                end: 'bottom bottom',
+                scrub: true
+            },
+            ease: 'power1.inOut'
+        })
+
+        leavesTimeLine
         .to('#f-right-leaf', {
-            y: -50,
-            duration: 1,
+            y: 200,
             ease: 'power1.inOut'
         }, '<')
-        .to('#f-left-leaf', {
-            y: +50,
-            duration: 1,
+        .from('#f-left-leaf', {
+            y: -200,
             ease: 'power1.inOut'
         }, '<')
     })

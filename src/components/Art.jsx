@@ -7,7 +7,7 @@ const Art = () => {
     const isMobile = useMediaQuery({maxWidth: 767})
 
     useGSAP(()=>{
-        const start = isMobile? 'top 20%' : 'top top'
+        const start = isMobile? 'top 5%' : 'top top'
 
         const maskTimeLine = gsap.timeline({
             scrollTrigger: {
@@ -32,7 +32,7 @@ const Art = () => {
             duration: 1,
             ease: 'power1.inOut'
         })
-        .to('.masked-content', {
+        .to('#masked-content', {
             opacity: 1,
             duration: 1,
             ease: 'power1.inOut'
@@ -57,7 +57,7 @@ const Art = () => {
           </ul>
 
           <div className="cocktail-img">
-            <img src="/images/under-img.jpg" alt="cocktail"  className="abs-center masked-img object-contain"/>
+            <img src="/images/under-img.jpg" alt="cocktail"  className="abs-center masked-img size-full object-contain"/>
           </div>
 
           <ul className="space-y-4 will-fade">
